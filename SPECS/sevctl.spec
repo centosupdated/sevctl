@@ -1,5 +1,5 @@
 Name:           sevctl
-Version:        0.3.0
+Version:        0.3.2
 Release:        1%{?dist}
 Summary:        Administrative utility for AMD SEV
 
@@ -37,6 +37,10 @@ BuildRequires:  openssl-devel
 
 
 %changelog
+* Mon Nov 28 2022 Tyler Fanelli <tfanelli@redhat.com>
+- Rebase to 0.3.2
+- Related: rhbz2135747
+
 * Fri Jul 1 2022 Tyler Fanelli <tfanelli@redhat.com>
 - Rebase to 0.3.0
 - Related: rhbz2085086
